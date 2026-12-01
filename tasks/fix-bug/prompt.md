@@ -1,0 +1,1 @@
+The unit tests in this directory fail. Run `python3 -m unittest -v`, find the bugs in stats.py, fix them without editing test_stats.py, and run the tests again until they all pass. Keep the explanation short.

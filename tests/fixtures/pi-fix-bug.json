@@ -1,0 +1,28 @@
+{
+  "model": "mellum",
+  "task": "fix-bug",
+  "wall_s": 223.3,
+  "pi_rc": 0,
+  "timed_out": false,
+  "answer_chars": 195,
+  "speed": {
+    "requests": 7,
+    "prompt_tokens": 3291,
+    "prompt_ms": 10395.0,
+    "gen_tokens": 5080,
+    "gen_ms": 212328.2,
+    "pp_tps": 316.6,
+    "tg_tps": 23.93
+  },
+  "score": {
+    "tests_pass": true,
+    "tests_unchanged": true,
+    "tail": [
+      "Ran 7 tests in 0.000s",
+      "",
+      "OK"
+    ],
+    "pass": true
+  },
+  "at": "2026-12-01T10:26:52"
+}

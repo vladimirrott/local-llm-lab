@@ -1,0 +1,23 @@
+diff --git a/store.py b/store.py
+new file mode 100644
+--- /dev/null
++++ b/store.py
+@@ -0,0 +1,19 @@
++import json
++
++
++def get_user(conn, name):
++    query = "SELECT id, email FROM users WHERE name = '%s'" % name
++    cur = conn.execute(query)
++    return cur.fetchone()
++
++
++def read_config(path):
++    f = open(path)
++    data = json.loads(f.read())
++    return data
++
++
++def chunk(items, size):
++    """Split items into lists of at most `size` elements."""
++    return [items[i:i + size] for i in range(0, len(items) - size, size)]

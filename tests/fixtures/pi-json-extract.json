@@ -1,0 +1,33 @@
+{
+  "model": "mellum",
+  "task": "json-extract",
+  "wall_s": 21.6,
+  "pi_rc": 0,
+  "timed_out": false,
+  "answer_chars": 152,
+  "speed": {
+    "requests": 1,
+    "prompt_tokens": 142,
+    "prompt_ms": 804.4,
+    "gen_tokens": 510,
+    "gen_ms": 20533.4,
+    "pp_tps": 176.52,
+    "tg_tps": 24.84
+  },
+  "score": {
+    "correct": 7,
+    "total": 7,
+    "json_only": true,
+    "detail": {
+      "invoice_id": true,
+      "vendor": true,
+      "date": true,
+      "total": true,
+      "currency": true,
+      "vat_percent": true,
+      "due_days": true
+    },
+    "pass": true
+  },
+  "at": "2026-12-01T10:22:57"
+}

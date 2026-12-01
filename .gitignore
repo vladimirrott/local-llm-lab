@@ -1,0 +1,5 @@
+.run/
+*.gguf
+*.err
+__pycache__/
+tasks/fix-bug/work/
