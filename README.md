@@ -64,3 +64,7 @@ Run on a plugged-in, idle machine. A download or a browser in the background cha
 - Prompt-processing speed depends on prompt length: short prompts measure lower than long ones.
 - Numbers belong to this laptop, its power profile and its thermals. They do not transfer to other CPUs.
 - pi runs with an isolated agent directory (`.run/pi-agent`), no user context files, no extensions and no skills.
+
+---
+
+To cite this project: Rotariu, V. (2026). *local-llm-lab* [Computer software]. <https://github.com/vladimirrott/local-llm-lab>
